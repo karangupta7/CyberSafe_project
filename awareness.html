@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awareness | CyberSafe</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html">Cyber<span>Safe</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="awareness.html">Awareness</a></li>
+      <li><a href="tools.html">Safety Tools</a></li>
+      <li><a href="report.html">Report Incident</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+    </ul>
+    <div>
+      <button class="icon-btn" id="themeBtn" aria-label="Change theme">☾</button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <h2>Types of Cybercrime</h2>
+    <p class="lead">Search or filter the list. Each card shows what the crime is, the law that applies in India and how to stay safe.</p>
+    <div class="toolbar">
+      <input type="search" id="crimeSearch" placeholder="Search e.g. phishing, OTP, password…" aria-label="Search">
+      <select id="crimeCat" aria-label="Category">
+        <option value="all">All categories</option>
+        <option>Financial</option><option>Technical</option><option>Personal</option><option>Social</option>
+      </select>
+    </div>
+    <p class="count" id="crimeCount"></p>
+    <div class="grid cols-3" id="crimeList"></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>© <span id="year"></span> CyberSafe – Summer Training Project, BCA 5th Semester</span>
+    <span>Helpline 1930 · cybercrime.gov.in</span>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/awareness.js"></script>
+</body>
+</html>

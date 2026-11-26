@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safety Tools | CyberSafe</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html">Cyber<span>Safe</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="awareness.html">Awareness</a></li>
+      <li><a href="tools.html">Safety Tools</a></li>
+      <li><a href="report.html">Report Incident</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+    </ul>
+    <div>
+      <button class="icon-btn" id="themeBtn" aria-label="Change theme">☾</button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <h2>Safety Tools</h2>
+    <p class="lead">Everything runs inside your browser. The password and the link you type are never sent anywhere.</p>
+    <div class="tool-grid">
+      <div class="card">
+        <h3>Password Strength Checker</h3>
+        <div class="row" style="margin-top:12px">
+          <input type="password" id="pwInput" placeholder="Type a password to test" autocomplete="off" aria-label="Password">
+          <button class="btn ghost" id="pwToggle" type="button">Show</button>
+        </div>
+        <div class="meter"><div id="pwBar"></div></div>
+        <p class="result-label" id="pwLabel"></p>
+        <p id="pwCrack" style="color:var(--muted);font-size:.9rem"></p>
+        <ul class="checklist" id="pwRules"></ul>
+      </div>
+      <div class="card">
+        <h3>Phishing Link Checker</h3>
+        <div class="row" style="margin-top:12px">
+          <input type="text" id="urlInput" placeholder="Paste a link, e.g. http://sbi-kyc-update.xyz" aria-label="URL">
+          <button class="btn brand" id="urlBtn" type="button">Check</button>
+        </div>
+        <div id="urlResult" style="margin-top:14px"></div>
+        <p style="margin-top:14px;color:var(--muted);font-size:.85rem">This is a rule-based check. It gives a warning, not a guarantee.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>© <span id="year"></span> CyberSafe – Summer Training Project, BCA 5th Semester</span>
+    <span>Helpline 1930 · cybercrime.gov.in</span>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/tools.js"></script>
+</body>
+</html>

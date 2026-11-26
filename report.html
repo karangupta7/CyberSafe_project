@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Report Incident | CyberSafe</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html">Cyber<span>Safe</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="awareness.html">Awareness</a></li>
+      <li><a href="tools.html">Safety Tools</a></li>
+      <li><a href="report.html">Report Incident</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+    </ul>
+    <div>
+      <button class="icon-btn" id="themeBtn" aria-label="Change theme">☾</button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <h2>Report a Cybercrime Incident</h2>
+    <p class="lead">Practise filling a complaint. The data is saved only in this browser. For a real incident call 1930 or use cybercrime.gov.in.</p>
+    <div id="notice" class="notice" role="status" hidden></div>
+    <div class="card form-card">
+      <form id="reportForm" novalidate>
+        <div class="form-cols">
+          <div class="field" id="f-name"><label for="name">Full name</label><input id="name" name="name" type="text"><div class="err"></div></div>
+          <div class="field" id="f-email"><label for="email">E-mail</label><input id="email" name="email" type="email"><div class="err"></div></div>
+        </div>
+        <div class="form-cols">
+          <div class="field" id="f-phone"><label for="phone">Mobile number</label><input id="phone" name="phone" type="tel" maxlength="10"><div class="err"></div></div>
+          <div class="field" id="f-category"><label for="category">Type of cybercrime</label>
+            <select id="category" name="category"><option value="">-- Select --</option>
+              <option>Phishing</option><option>Online Banking / UPI Fraud</option><option>Identity Theft</option>
+              <option>Hacking</option><option>Ransomware</option><option>Cyber Stalking</option>
+              <option>Cyber Bullying</option><option>Sextortion</option><option>Job / Lottery Scam</option><option>Other</option></select>
+            <div class="err"></div></div>
+        </div>
+        <div class="form-cols">
+          <div class="field" id="f-date"><label for="date">Date of incident</label><input id="date" name="date" type="date"><div class="err"></div></div>
+          <div class="field" id="f-loss"><label for="loss">Money lost (₹, optional)</label><input id="loss" name="loss" type="number" min="0"><div class="err"></div></div>
+        </div>
+        <div class="field" id="f-description"><label for="description">What happened?</label><textarea id="description" name="description"></textarea><div class="err"></div></div>
+        <button class="btn brand" type="submit">Submit complaint</button>
+      </form>
+    </div>
+
+    <h2 style="margin-top:44px">Track a complaint</h2>
+    <div class="row" style="max-width:560px;margin:12px 0">
+      <input type="text" id="trackId" placeholder="CS-YYYYMMDD-0000" aria-label="Reference number">
+      <button class="btn ghost" id="trackBtn" type="button">Track</button>
+    </div>
+    <p id="trackOut" style="color:var(--muted);margin-bottom:28px"></p>
+
+    <h2>Saved complaints</h2>
+    <p id="emptyMsg" class="lead">No complaint has been saved yet.</p>
+    <div class="table-wrap">
+      <table class="data"><thead><tr><th>Reference</th><th>Type</th><th>Date</th><th>Status</th></tr></thead>
+      <tbody id="reportRows"></tbody></table>
+    </div>
+    <p style="margin-top:16px"><button class="btn ghost" id="clearBtn" type="button">Clear all</button></p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>© <span id="year"></span> CyberSafe – Summer Training Project, BCA 5th Semester</span>
+    <span>Helpline 1930 · cybercrime.gov.in</span>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/report.js"></script>
+</body>
+</html>
